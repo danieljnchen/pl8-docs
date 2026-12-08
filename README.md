@@ -7,7 +7,7 @@ through a small, strict status lifecycle (`TODO`, `BLOCKED`, `IN_PROGRESS`,
 `TODO` for you and emits an event, so agents can pick up work as it becomes
 ready.
 
-PL8 has no web UI. You use it through [`pl8-cli`](https://github.com/dchenstealth/pl8-cli),
+PL8 has no web UI. You use it through [`pl8-cli`](https://github.com/danieljnchen/pl8-cli),
 which prints one JSON document per command and signals failures with
 well-defined exit codes, so agents can drive it without scraping text.
 
@@ -41,10 +41,10 @@ See the [user docs](user_docs/):
 
 | Repo | What it is |
 | --- | --- |
-| [pl8-docs](https://github.com/dchenstealth/pl8-docs) | This repo: user docs and architecture docs |
-| [pl8-services](https://github.com/dchenstealth/pl8-services) | OpenTofu infrastructure and Lambda code you deploy |
-| [pl8-cli](https://github.com/dchenstealth/pl8-cli) | The `pl8` command line ([PyPI](https://pypi.org/project/pl8-cli/)) |
-| [pl8-base](https://github.com/dchenstealth/pl8-base) | Python data layer and source of truth for the data model ([PyPI](https://pypi.org/project/pl8-base/)) |
+| [pl8-docs](https://github.com/danieljnchen/pl8-docs) | This repo: user docs and architecture docs |
+| [pl8-services](https://github.com/danieljnchen/pl8-services) | OpenTofu infrastructure and Lambda code you deploy |
+| [pl8-cli](https://github.com/danieljnchen/pl8-cli) | The `pl8` command line ([PyPI](https://pypi.org/project/pl8-cli/)) |
+| [pl8-base](https://github.com/danieljnchen/pl8-base) | Python data layer and source of truth for the data model ([PyPI](https://pypi.org/project/pl8-base/)) |
 
 ## About this repo
 
