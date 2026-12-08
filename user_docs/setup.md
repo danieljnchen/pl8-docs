@@ -13,7 +13,7 @@ command.
 
 It has three parts:
 1. [Deploy the backend](#1-deploy-the-backend) from
-   [pl8-services](https://github.com/dchenstealth/pl8-services) with OpenTofu.
+   [pl8-services](https://github.com/danieljnchen/pl8-services) with OpenTofu.
 2. [Grant access](#2-grant-access) to the people and agents who will use it.
 3. [Install the CLI](#3-install-the-cli) and point it at your deployment.
 
@@ -38,7 +38,7 @@ run several environments side by side in one account. This guide uses `prod`.
 ### Clone pl8-services
 
 ```bash
-git clone https://github.com/dchenstealth/pl8-services.git
+git clone https://github.com/danieljnchen/pl8-services.git
 cd pl8-services
 ```
 
@@ -83,7 +83,7 @@ The defaults suit a small team. Settings you may want to change:
 | `*_log_retention_days` | `14` | CloudWatch Logs retention for each Lambda |
 | `alarm_actions` | `[]` | SNS topic ARNs to notify when an event fails (see [Monitoring](#monitoring)) |
 
-See [`infra/variables.tf`](https://github.com/dchenstealth/pl8-services/blob/main/infra/variables.tf)
+See [`infra/variables.tf`](https://github.com/danieljnchen/pl8-services/blob/main/infra/variables.tf)
 for every variable.
 
 ### Build and apply
